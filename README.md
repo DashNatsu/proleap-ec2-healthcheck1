@@ -1,3 +1,4 @@
+
 # Linux EC2 Health Check Script
 
 ## Project Description
@@ -23,6 +24,11 @@ This project contains a Bash shell script that performs a Linux system health ch
 - Displays failed services
 - Displays listening ports
 
+- Displays system information
+- Generates timestamped health reports
+- Shows memory and CPU usage
+- Monitors disk utilization
+- Displays Disk Status (Normal, Warning, Critical)
 ---
 
 ## Prerequisites

@@ -76,3 +76,15 @@ echo
 echo "=============================================="
 echo "Health Check Completed"
 echo "=============================================="
+
+DISK_USAGE=$(df / | awk 'NR==2 {gsub("%",""); print $5}')
+
+echo "Disk Usage: ${DISK_USAGE}%"
+
+if [ "$DISK_USAGE" -lt 80 ]; then
+    echo "Disk Status: Normal"
+elif [ "$DISK_USAGE" -lt 90 ]; then
+    echo "Disk Status: Warning"
+else
+    echo "Disk Status: Critical"
+fi
