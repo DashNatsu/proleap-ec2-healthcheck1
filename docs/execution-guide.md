@@ -17,3 +17,4 @@ chmod +x healthcheck.sh
 ```
 
 5. The generated health report will be saved in the `reports` directory.
+6. If permission is denied, run chmod +x healthcheck.sh before executing the script.
